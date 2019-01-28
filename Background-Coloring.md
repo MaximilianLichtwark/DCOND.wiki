@@ -1,1 +1,1 @@
-# DCOND's Instant Background Coloring Feature:
+# DCOND's Instant Background Coloring Function:
