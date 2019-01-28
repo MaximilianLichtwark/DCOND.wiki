@@ -9,9 +9,9 @@ Example (RED):
 
 Aviable Colors:
 
-- Black
-- White
-- Red
-- Blue
-- Yellow
-- Green
+- Black  (`tc-black`)
+- White  (`tc-white`)
+- Red    (`tc-red`)
+- Blue   (`tc-blue`)
+- Yellow (`tc-yellow`)
+- Green  (`tc-green`)
