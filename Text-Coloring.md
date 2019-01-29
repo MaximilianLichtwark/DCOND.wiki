@@ -5,7 +5,7 @@ Prefix to Color your Text: `tc` (tc = Text-Color)
 
 Example (RED):
 
-`<div class="tc-black">THIS IS <span class="tc-yellow">A</span> TEST</div>`
+`<div class="tc-red">THIS IS <span class="tc-yellow">A</span> TEST</div>`
 
 Aviable Colors:
 
