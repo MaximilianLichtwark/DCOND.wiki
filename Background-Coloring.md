@@ -5,7 +5,7 @@ Prefix to Color your Background: `bc` (bc = Background-Color)
 
 Example (RED):
 
-`<div class="bc-red">_TEXT_</div>`
+`<div class="bc-red"> TEXT </div>`
 
 Aviable Colors:
 
